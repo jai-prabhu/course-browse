@@ -58,14 +58,12 @@ src/
 
 ## Deployment
 The project is hosted live on:  
-🔗 **[Live Demo Link](#)**  
-(Replace the `#` with your deployed link on Vercel, Netlify, or GitHub Pages)
+🔗 **[Live Demo Link](https://course-browse-eta.vercel.app/)** 
 
 ---
 
 ## Preview Video
-🎥 **[Watch Demo](#)**  
-(Replace the `#` with your Google Drive / Loom / YouTube unlisted video link)
+🎥 **[Watch Demo](https://www.loom.com/share/db98d22a8f2c4943a8c4063d1dcc6d81)**  
 
 ---
 
@@ -77,5 +75,5 @@ The project is hosted live on:
 ---
 
 ## Author
-**Name:** [Your Name]  
-**Date:** [Submission Date]  
+**Name:** Jai Prabhu J  
+**Date:** 06 October 2025 
