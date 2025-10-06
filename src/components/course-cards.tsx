@@ -59,7 +59,7 @@ export const CourseCard = ({ showButton, setShowButton, type }: {showButton: boo
             return (
         <div 
         key={index}
-        className={`relative perspective-250 z-20 ${!type ? "max-w-xs" : "max-w-2xl"} w-full flex-shrink-0`}>
+        className={`relative [perspective: 250px] z-20 ${!type ? "max-w-xs" : "max-w-2xl"} w-full flex-shrink-0`}>
             { index === 0 && (
             <>
                 <div className="absolute bg-orange-400 -top-2 ml-4 px-2 py-1 rounded-b-lg rounded-tl-lg text-sm z-20">
