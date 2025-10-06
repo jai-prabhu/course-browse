@@ -1,6 +1,5 @@
 /**@type {import('tailwindcss').Config} */
 
-import lineClamp from "@tailwindcss/line-clamp";
 
 export default {
     content: [
@@ -19,7 +18,7 @@ export default {
             },
         },
     },
-    plugins: [lineClamp, 
+    plugins: [
         function ({ addUtilities }) {
             const newUtilities = {
             ".perspective-250": {perspective: "250px"},

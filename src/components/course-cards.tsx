@@ -1,23 +1,13 @@
-import { useRef, useState } from "react";
-import { UserIcon, ClockIcon, IndianRupeeIcon, ShoppingCartIcon, ArrowRightIcon, ArrowLeftIcon } from "lucide-react";
+import { useRef } from "react";
+import { UserIcon, ClockIcon, IndianRupeeIcon, ShoppingCartIcon, ArrowRightIcon } from "lucide-react";
 import CardImg from "../assets/subject3.png";
 import { Badge } from "./badge";
 import { Avatar } from "./avatar";
 
-export const CourseCard = ({ showButton, setShowButton, showLeftButton, setShowLeftButton, type }: {showButton: boolean; setShowButton: (val: boolean) => void; showLeftButton: boolean; setShowLeftButton: (val: boolean) => void; type?: string}) => {
+export const CourseCard = ({ showButton, setShowButton, type }: {showButton: boolean; setShowButton: (val: boolean) => void; type?: string}) => {
 
     const flexRef = useRef<HTMLDivElement>(null);
 
-    const handleScrollLeft = () => {
-
-        const e = flexRef.current;
-
-        if (!e) return;
-
-        if (e.scrollWidth > e.clientWidth) return;
-
-
-    }
 
     const handleScrollRight = () => {
 
@@ -60,14 +50,6 @@ export const CourseCard = ({ showButton, setShowButton, showLeftButton, setShowL
         transition-all duration-500 hover:scale-110 hover:brightness-90 hover:translate-x-2"
         onClick={handleScrollRight}>
             <ArrowRightIcon className="text-foreground"/>
-        </button>
-
-        <button 
-        style={{ opacity: !showLeftButton ? "0%" : "100%", scale: !showLeftButton ? "0%" : "100%"}}
-        className="absolute top-[50%] -left-30 p-4 bg-background rounded-full cursor-pointer z-40
-        transition-all duration-500 hover:scale-110 hover:brightness-90 hover:translate-x-2"
-        onClick={handleScrollLeft}>
-            <ArrowLeftIcon className="text-foreground"/>
         </button>
 
         
